@@ -1,0 +1,9 @@
+index,description,n,spearman,spearman_lo,spearman_hi,auc_alert_or_worse,auc_lo,auc_hi
+#indicator+name,#meta+description,#meta+n,#indicator+spearman,#indicator+spearman+lo,#indicator+spearman+hi,#indicator+auc,#indicator+auc+lo,#indicator+auc+hi
+dsi,Drought Severity Index (rain + vegetation),785,0.649,0.542,0.712,0.897,0.847,0.936
+spi3,SPI-3 (rainfall only),785,0.413,0.276,0.517,0.759,0.678,0.825
+spi1,SPI-1 (rainfall only),785,0.147,-0.023,0.305,0.598,0.495,0.696
+spi6,SPI-6 (rainfall only),785,0.587,0.481,0.649,0.857,0.806,0.897
+ndvi_z3,"NDVI anomaly, 3-month (vegetation only)",785,0.725,0.609,0.78,0.938,0.899,0.966
+vci,Vegetation Condition Index,785,0.684,0.578,0.743,0.91,0.873,0.938
+dsi_prev,DSI one month earlier,785,0.673,0.562,0.737,0.907,0.858,0.947

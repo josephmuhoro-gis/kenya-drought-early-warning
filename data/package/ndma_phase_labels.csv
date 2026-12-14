@@ -1,0 +1,830 @@
+county,month,phase,month_source,method,source_file
+#adm1+name,#date+month,#status+drought_phase,#meta+month_source,#meta+method,#meta+source_file
+Baringo,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Embu,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Garissa,2025-09-01,Alert,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Isiolo,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Kajiado,2025-09-01,Alert,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Kilifi,2025-09-01,Alert,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Kitui,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Kwale,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Laikipia,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Lamu,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Makueni,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Mandera,2025-09-01,Alert,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Marsabit,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Meru,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Narok,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Nyeri,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Samburu,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Taita Taveta,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Tana River,2025-09-01,Alert,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Tharaka Nithi,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Turkana,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Wajir,2025-09-01,Alert,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+West Pokot,2025-09-01,Normal,title,narrative,NATIONAL_DROUGHT_EARLY_WARNING__BULLETIN_SEPTEMBER_202520251017175938.pdf
+Baringo,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Embu,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Garissa,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Isiolo,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Kajiado,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Kilifi,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Kitui,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Kwale,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Laikipia,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Lamu,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Makueni,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Mandera,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Marsabit,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Meru,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Narok,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Nyeri,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Samburu,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Taita Taveta,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Tana River,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Tharaka Nithi,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Turkana,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Wajir,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+West Pokot,2023-12-01,Normal,filename,narrative,National_DEW_Bulletin-December_202320240117130534.pdf
+Baringo,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Embu,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Garissa,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Isiolo,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Kajiado,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Kilifi,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Kitui,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Kwale,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Laikipia,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Lamu,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Makueni,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Mandera,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Marsabit,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Meru,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Narok,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Nyeri,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Samburu,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Taita Taveta,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Tana River,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Tharaka Nithi,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Turkana,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Wajir,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+West Pokot,2024-02-01,Normal,filename,narrative,"National_DEW_Bulletin-Feb_2024,20240313062224.pdf"
+Baringo,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Embu,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Garissa,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Isiolo,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Kajiado,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Kilifi,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Kitui,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Kwale,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Laikipia,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Lamu,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Makueni,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Mandera,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Marsabit,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Meru,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Narok,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Nyeri,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Samburu,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Taita Taveta,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Tana River,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Tharaka Nithi,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Turkana,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Wajir,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+West Pokot,2024-01-01,Normal,filename,narrative,National_DEW_Bulletin_-January_202420240213111214.pdf
+Baringo,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Embu,2026-01-01,Normal,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Garissa,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Isiolo,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Kajiado,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Kilifi,2026-01-01,Alarm,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Kitui,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Kwale,2026-01-01,Alarm,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Laikipia,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Lamu,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Makueni,2026-01-01,Normal,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Mandera,2026-01-01,Alarm,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Marsabit,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Meru,2026-01-01,Normal,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Narok,2026-01-01,Normal,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Nyeri,2026-01-01,Normal,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Samburu,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Taita Taveta,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Tana River,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Tharaka Nithi,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Turkana,2026-01-01,Alert,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Wajir,2026-01-01,Alarm,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+West Pokot,2026-01-01,Normal,caption,narrative,National_DEW_Bulletin_January_202620260217011002.pdf
+Baringo,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Embu,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Garissa,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Isiolo,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Kajiado,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Kilifi,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Kitui,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Kwale,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Laikipia,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Lamu,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Makueni,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Mandera,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Marsabit,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Meru,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Narok,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Nyeri,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Samburu,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Taita Taveta,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Tana River,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Tharaka Nithi,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Turkana,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Wajir,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+West Pokot,2024-04-01,Normal,filename,narrative,National_Drought_EW_Bulletin_-_April_202420241025112509.pdf
+Baringo,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Embu,2022-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Garissa,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Isiolo,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Kajiado,2022-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Kilifi,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Kitui,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Kwale,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Laikipia,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Lamu,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Makueni,2022-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Mandera,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Marsabit,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Meru,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Narok,2022-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Nyeri,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Samburu,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Taita Taveta,2022-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Tana River,2022-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Tharaka Nithi,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Turkana,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Wajir,2022-04-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+West Pokot,2022-04-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-April_202220220901101110.pdf
+Baringo,2022-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Embu,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Garissa,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Isiolo,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Kajiado,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Kilifi,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Kitui,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Kwale,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Laikipia,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Lamu,2022-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Makueni,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Mandera,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Marsabit,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Meru,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Narok,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Nyeri,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Samburu,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Taita Taveta,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Tana River,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Tharaka Nithi,2022-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Turkana,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Wajir,2022-08-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+West Pokot,2022-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-August_202220220901120549.pdf
+Baringo,2022-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Embu,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Garissa,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Isiolo,2022-06-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Kajiado,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Kilifi,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Kitui,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Kwale,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Laikipia,2022-06-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Lamu,2022-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Makueni,2022-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Mandera,2022-06-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Marsabit,2022-06-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Meru,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Narok,2022-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Nyeri,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Samburu,2022-06-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Taita Taveta,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Tana River,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Tharaka Nithi,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Turkana,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Wajir,2022-06-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+West Pokot,2022-06-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-June_202220220901105935.pdf
+Baringo,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Embu,2022-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Garissa,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Isiolo,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Kajiado,2022-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Kilifi,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Kitui,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Kwale,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Laikipia,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Lamu,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Makueni,2022-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Mandera,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Marsabit,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Meru,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Narok,2022-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Nyeri,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Samburu,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Taita Taveta,2022-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Tana River,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Tharaka Nithi,2022-05-01,Recovery,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Turkana,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Wajir,2022-05-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+West Pokot,2022-05-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin-May_202220220901103817.pdf
+Baringo,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Embu,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Garissa,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Isiolo,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Kajiado,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Kilifi,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Kitui,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Kwale,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Laikipia,2023-09-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Lamu,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Makueni,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Mandera,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Marsabit,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Meru,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Narok,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Nyeri,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Samburu,2023-09-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Taita Taveta,2023-09-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Tana River,2023-09-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Tharaka Nithi,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Turkana,2023-09-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Wajir,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+West Pokot,2023-09-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin-September_202320231012114733.pdf
+Baringo,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Embu,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Garissa,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Isiolo,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Kajiado,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Kilifi,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Kitui,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Kwale,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Laikipia,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Lamu,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Makueni,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Mandera,2021-02-01,Alarm,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Marsabit,2021-02-01,Alarm,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Meru,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Narok,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Nyeri,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Samburu,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Taita Taveta,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Tana River,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Tharaka Nithi,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Turkana,2021-02-01,Alarm,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Wajir,2021-02-01,Alert,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+West Pokot,2021-02-01,Normal,caption,table,National_Drought_Early_Warning_Bulletin_-_March_202120211222112803.pdf
+Baringo,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Embu,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Garissa,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Isiolo,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Kajiado,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Kilifi,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Kitui,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Kwale,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Laikipia,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Lamu,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Makueni,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Mandera,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Marsabit,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Meru,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Narok,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Nyeri,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Samburu,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Taita Taveta,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Tana River,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Tharaka Nithi,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Turkana,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Wajir,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+West Pokot,2025-04-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_April_2025_20250516121021.pdf
+Baringo,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Embu,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Garissa,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Isiolo,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Kajiado,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Kilifi,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Kitui,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Kwale,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Laikipia,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Lamu,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Makueni,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Mandera,2025-08-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Marsabit,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Meru,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Narok,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Nyeri,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Samburu,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Taita Taveta,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Tana River,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Tharaka Nithi,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Turkana,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Wajir,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+West Pokot,2025-08-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_August_202520250922094134.pdf
+Baringo,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Embu,2026-02-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Garissa,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Isiolo,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Kajiado,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Kilifi,2026-02-01,Alarm,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Kitui,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Kwale,2026-02-01,Alarm,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Laikipia,2026-02-01,Pre-Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Lamu,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Makueni,2026-02-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Mandera,2026-02-01,Alarm,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Marsabit,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Meru,2026-02-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Narok,2026-02-01,Pre-Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Nyeri,2026-02-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Samburu,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Taita Taveta,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Tana River,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Tharaka Nithi,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Turkana,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Wajir,2026-02-01,Alarm,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+West Pokot,2026-02-01,Alert,caption,narrative,National_Drought_Early_Warning_Bulletin_Feb_202620260311171955.pdf
+Baringo,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Embu,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Garissa,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Isiolo,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Kajiado,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Kilifi,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Kitui,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Kwale,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Laikipia,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Lamu,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Makueni,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Mandera,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Marsabit,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Meru,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Narok,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Nyeri,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Samburu,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Taita Taveta,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Tana River,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Tharaka Nithi,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Turkana,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Wajir,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+West Pokot,2025-07-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_July_202520250818123955.pdf
+Baringo,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Embu,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Garissa,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Isiolo,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Kajiado,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Kilifi,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Kitui,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Kwale,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Laikipia,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Lamu,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Makueni,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Mandera,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Marsabit,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Meru,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Narok,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Nyeri,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Samburu,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Taita Taveta,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Tana River,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Tharaka Nithi,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Turkana,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Wajir,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+West Pokot,2024-06-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_June_202420240715131856.pdf
+Baringo,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Embu,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Garissa,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Isiolo,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Kajiado,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Kilifi,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Kitui,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Kwale,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Laikipia,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Lamu,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Makueni,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Mandera,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Marsabit,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Meru,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Narok,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Nyeri,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Samburu,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Taita Taveta,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Tana River,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Tharaka Nithi,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Turkana,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Wajir,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+West Pokot,2025-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bulletin_June_202520250714160837.pdf
+Baringo,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Embu,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Garissa,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Isiolo,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Kajiado,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Kilifi,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Kitui,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Kwale,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Laikipia,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Lamu,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Makueni,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Mandera,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Marsabit,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Meru,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Narok,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Nyeri,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Samburu,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Taita Taveta,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Tana River,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Tharaka Nithi,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Turkana,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Wajir,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+West Pokot,2024-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202420240429090812.pdf
+Baringo,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Embu,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Garissa,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Isiolo,2025-03-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Kajiado,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Kilifi,2025-03-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Kitui,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Kwale,2025-03-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Laikipia,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Lamu,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Makueni,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Mandera,2025-03-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Marsabit,2025-03-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Meru,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Narok,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Nyeri,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Samburu,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Taita Taveta,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Tana River,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Tharaka Nithi,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Turkana,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Wajir,2025-03-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+West Pokot,2025-03-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_March_202520250422103624.pdf
+Baringo,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Embu,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Garissa,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Isiolo,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Kajiado,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Kilifi,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Kitui,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Kwale,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Laikipia,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Lamu,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Makueni,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Mandera,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Marsabit,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Meru,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Narok,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Nyeri,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Samburu,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Taita Taveta,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Tana River,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Tharaka Nithi,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Turkana,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Wajir,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+West Pokot,2025-05-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_May_202520250619150815.pdf
+Baringo,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Embu,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Garissa,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Isiolo,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Kajiado,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Kilifi,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Kitui,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Kwale,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Laikipia,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Lamu,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Makueni,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Mandera,2025-11-01,Alarm,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Marsabit,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Meru,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Narok,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Nyeri,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Samburu,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Taita Taveta,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Tana River,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Tharaka Nithi,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Turkana,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Wajir,2025-11-01,Alert,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+West Pokot,2025-11-01,Normal,filename,narrative,National_Drought_Early_Warning_Bulletin_November_202520251218231708.pdf
+Baringo,2026-06-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Embu,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Garissa,2026-06-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Isiolo,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Kajiado,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Kilifi,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Kitui,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Kwale,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Laikipia,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Lamu,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Makueni,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Mandera,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Marsabit,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Meru,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Narok,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Nyeri,2026-06-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Samburu,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Taita Taveta,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Tana River,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Tharaka Nithi,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Turkana,2026-06-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Wajir,2026-06-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+West Pokot,2026-06-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_June_202620260713104959.pdf
+Baringo,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Embu,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Garissa,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Isiolo,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Kajiado,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Kilifi,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Kitui,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Kwale,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Laikipia,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Lamu,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Makueni,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Mandera,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Marsabit,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Meru,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Narok,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Nyeri,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Samburu,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Taita Taveta,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Tana River,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Tharaka Nithi,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Turkana,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Wajir,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+West Pokot,2026-05-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_May_202620260613202358.pdf
+Baringo,2026-10-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Embu,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Garissa,2026-10-01,Pre-Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Isiolo,2026-10-01,Pre-Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Kajiado,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Kilifi,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Kitui,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Kwale,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Laikipia,2026-10-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Lamu,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Makueni,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Mandera,2026-10-01,Pre-Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Marsabit,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Meru,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Narok,2026-10-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Nyeri,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Samburu,2026-10-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Taita Taveta,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Tana River,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Tharaka Nithi,2026-10-01,Normal,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Turkana,2026-10-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Wajir,2026-10-01,Pre-Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+West Pokot,2026-10-01,Alert,caption,narrative,National_Drought_Early_Warning_Bullletin_October_202620261117234201.pdf
+Baringo,2022-10-01,Normal,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Embu,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Garissa,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Isiolo,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Kajiado,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Kilifi,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Kitui,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Kwale,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Laikipia,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Lamu,2022-10-01,Normal,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Makueni,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Mandera,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Marsabit,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Meru,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Narok,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Nyeri,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Samburu,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Taita Taveta,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Tana River,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Tharaka Nithi,2022-10-01,Alert,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Turkana,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Wajir,2022-10-01,Alarm,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+West Pokot,2022-10-01,Normal,filename,narrative,National_Drought_Early_Warning_Drought-Ocotober_202220221123120334.pdf
+Baringo,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Embu,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Garissa,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Isiolo,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Kajiado,2023-08-01,Alert,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Kilifi,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Kitui,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Kwale,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Laikipia,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Lamu,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Makueni,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Mandera,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Marsabit,2023-08-01,Recovery,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Meru,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Narok,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Nyeri,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Samburu,2023-08-01,Alert,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Taita Taveta,2023-08-01,Alert,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Tana River,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Tharaka Nithi,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Turkana,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Wajir,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+West Pokot,2023-08-01,Normal,caption,narrative,National_Monthly_Drought_Bulletin_-_August_202320230914170254.pdf
+Baringo,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Embu,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Garissa,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Isiolo,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Kajiado,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Kilifi,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Kitui,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Kwale,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Laikipia,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Lamu,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Makueni,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Mandera,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Marsabit,2023-01-01,Emergency,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Meru,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Narok,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Nyeri,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Samburu,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Taita Taveta,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Tana River,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Tharaka Nithi,2023-01-01,Normal,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Turkana,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Wajir,2023-01-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+West Pokot,2023-01-01,Alert,caption,narrative,National_Monthly_Drought_Update-_February_202320230508100349.pdf
+Baringo,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Embu,2022-12-01,Normal,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Garissa,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Isiolo,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Kajiado,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Kilifi,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Kitui,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Kwale,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Laikipia,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Lamu,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Makueni,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Mandera,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Marsabit,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Meru,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Narok,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Nyeri,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Samburu,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Taita Taveta,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Tana River,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Tharaka Nithi,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Turkana,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Wajir,2022-12-01,Alarm,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+West Pokot,2022-12-01,Alert,caption,narrative,National_Monthly_Drought_Update-_January_202320230508095335.pdf
+Baringo,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Embu,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Garissa,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Isiolo,2023-06-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Kajiado,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Kilifi,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Kitui,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Kwale,2023-06-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Laikipia,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Lamu,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Makueni,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Mandera,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Marsabit,2023-06-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Meru,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Narok,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Nyeri,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Samburu,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Taita Taveta,2023-06-01,Alert,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Tana River,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Tharaka Nithi,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Turkana,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Wajir,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+West Pokot,2023-06-01,Normal,caption,narrative,National_Monthly_Drought_Update-_June_202320230825123856.pdf
+Baringo,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Embu,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Garissa,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Isiolo,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Kajiado,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Kilifi,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Kitui,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Kwale,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Laikipia,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Lamu,2023-04-01,Alert,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Makueni,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Mandera,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Marsabit,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Meru,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Narok,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Nyeri,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Samburu,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Taita Taveta,2023-04-01,Alert,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Tana River,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Tharaka Nithi,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Turkana,2023-04-01,Recovery,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Wajir,2023-04-01,Alert,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+West Pokot,2023-04-01,Normal,caption,narrative,National_Monthly_Drought_Update-_May_202320230825121931.pdf
+Baringo,2022-09-01,Normal,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Embu,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Garissa,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Isiolo,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Kajiado,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Kilifi,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Kitui,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Kwale,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Laikipia,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Lamu,2022-09-01,Normal,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Makueni,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Mandera,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Marsabit,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Meru,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Narok,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Nyeri,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Samburu,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Taita Taveta,2022-09-01,Alert,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Tana River,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Tharaka Nithi,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Turkana,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Wajir,2022-09-01,Alarm,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+West Pokot,2022-09-01,Normal,filename,narrative,National_Monthly_Drought_Update-_September_202220230508100344.pdf
+Baringo,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Embu,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Garissa,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Isiolo,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Kajiado,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Kilifi,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Kitui,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Kwale,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Laikipia,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Lamu,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Makueni,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Mandera,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Marsabit,2023-03-01,Emergency,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Meru,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Narok,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Nyeri,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Samburu,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Taita Taveta,2023-03-01,Alert,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Tana River,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Tharaka Nithi,2023-03-01,Normal,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Turkana,2023-03-01,Emergency,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Wajir,2023-03-01,Alarm,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+West Pokot,2023-03-01,Normal,caption,narrative,National_Monthly_Drought_Update_-_April_202320230825103425.pdf
+Baringo,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Embu,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Garissa,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Isiolo,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Kajiado,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Kilifi,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Kitui,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Kwale,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Laikipia,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Lamu,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Makueni,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Mandera,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Marsabit,2023-07-01,Recovery,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Meru,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Narok,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Nyeri,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Samburu,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Taita Taveta,2023-07-01,Recovery,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Tana River,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Tharaka Nithi,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Turkana,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Wajir,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+West Pokot,2023-07-01,Normal,filename,narrative,National_Monthly_Drought_Update_20230825124446.pdf
+Baringo,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Embu,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Garissa,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Isiolo,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Kajiado,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Kilifi,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Kitui,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Kwale,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Laikipia,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Lamu,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Makueni,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Mandera,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Marsabit,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Meru,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Narok,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Nyeri,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Samburu,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Taita Taveta,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Tana River,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Tharaka Nithi,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Turkana,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Wajir,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+West Pokot,2024-05-01,Normal,caption,narrative,_National_DEW_Bulletin_May_202420240621130511.pdf
+Baringo,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Embu,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Garissa,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Isiolo,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Kajiado,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Kilifi,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Kitui,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Kwale,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Laikipia,2023-10-01,Alert,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Lamu,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Makueni,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Mandera,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Marsabit,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Meru,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Narok,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Nyeri,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Samburu,2023-10-01,Alert,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Taita Taveta,2023-10-01,Alert,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Tana River,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Tharaka Nithi,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Turkana,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+Wajir,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf
+West Pokot,2023-10-01,Normal,caption,narrative,_National_Drought_Early_Warning_Bulletin-October_202320231214105612.pdf

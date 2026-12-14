@@ -1,0 +1,71 @@
+file,column,hxl_tag,description,unit
+county_month_indicators.csv,pcode,#adm1+code,Kenya COD-AB county code (OCHA / IEBC),text
+county_month_indicators.csv,county,#adm1+name,County name (COD-AB spelling),text
+county_month_indicators.csv,date,#date+month,First day of the month (YYYY-MM-DD),date
+county_month_indicators.csv,rain_mm,#indicator+rain+total,"Monthly rainfall, county mean of CHIRPS pentad (sum of pentads)",mm
+county_month_indicators.csv,spi1,#indicator+spi+m1,"Standardised Precipitation Index, 1 month (gamma fit per county and calendar month, baseline 1991-2020)",z
+county_month_indicators.csv,spi3,#indicator+spi+m3,SPI over 3 months,z
+county_month_indicators.csv,spi6,#indicator+spi+m6,SPI over 6 months,z
+county_month_indicators.csv,ndvi,#indicator+ndvi,"County mean MODIS MOD13Q1 NDVI (quality-filtered, monthly mean of 16-day composites)",index
+county_month_indicators.csv,ndvi_z,#indicator+ndvi_z,"NDVI z-score against the same calendar month, baseline 2001-2020",z
+county_month_indicators.csv,ndvi_z3,#indicator+ndvi_z+m3,3-month mean NDVI z-score,z
+county_month_indicators.csv,vci,#indicator+vci,"Vegetation Condition Index, 0-100 (capped), baseline 2001-2020",0-100
+county_month_indicators.csv,dsi,#indicator+dsi,Drought Severity Index = mean of SPI-3 and 3-month NDVI z-score (negative = drier/browner),z
+county_month_indicators.csv,dsi_class,#status+dsi_class,Fixed a priori DSI class: normal > -0.5; pre-alert -0.5 to -1; alert -1 to -1.5; alarm -1.5 to -2; emergency <= -2,text
+county_month_indicators.csv,warning_prob,#indicator+prob+alert_or_worse,"Calibrated probability that NDMA classifies the county Alert or worse (logistic model on SPI-3, SPI-6, NDVI z3, VCI; fitted on 2021-2026 NDMA labels; earlier months are extrapolation)",0-1
+county_month_indicators.csv,warning_alert,#status+warning_flag,1 if warning_prob >= 0.5,0/1
+county_population.csv,pcode,#adm1+code,Kenya COD-AB county code (OCHA / IEBC),text
+county_population.csv,county,#adm1+name,County name (COD-AB spelling),text
+county_population.csv,pop_2019_census,#population+total,"County population, KNBS 2019 census",people
+county_population.csv,women_15_49_est,#population+f+age_15_49,Women aged 15-49: census total times WorldPop 2020 age share,people
+county_population.csv,children_u5_est,#population+children+age_0_4,Children under 5: census total times WorldPop 2020 age share,people
+county_population.csv,share_women_15_49,#indicator+share+f_15_49,WorldPop 2020 share of women 15-49,fraction
+county_population.csv,share_children_u5,#indicator+share+u5,WorldPop 2020 share of children under 5,fraction
+county_population.csv,worldpop_2020_total,#population+worldpop,"WorldPop 2020 age-sex (UN-adjusted) county total, for comparison only",people
+county_population.csv,worldpop_to_census_ratio,#indicator+ratio+worldpop_census,WorldPop total divided by census total,ratio
+county_exposure_summary.csv,pcode,#adm1+code,Kenya COD-AB county code (OCHA / IEBC),text
+county_exposure_summary.csv,county,#adm1+name,County name (COD-AB spelling),text
+county_exposure_summary.csv,pop_2019_census,#population+total,"County population, KNBS 2019 census",people
+county_exposure_summary.csv,months,#meta+months,Months with a warning score (Mar 2001 to Aug 2026),months
+county_exposure_summary.csv,pct_months_alert_2001_2026,#indicator+pct+alert_all,Share of months with warning probability >= 0.5,percent
+county_exposure_summary.csv,pct_months_alert_2021_2026,#indicator+pct+alert_2021_26,"Same, 2021-2026 only (the period with NDMA labels)",percent
+county_exposure_summary.csv,longest_spell_months,#indicator+months+longest_spell,Longest run of consecutive months in Alert or worse,months
+county_exposure_summary.csv,avg_people_in_alert,#affected+inneed+avg,Average number of people in Alert-or-worse months (population times share of months),people
+county_exposure_summary.csv,avg_children_u5_in_alert,#affected+children+age_0_4+avg,Same for children under 5,people
+county_exposure_summary.csv,avg_women_15_49_in_alert,#affected+f+age_15_49+avg,Same for women 15-49,people
+county_exposure_summary.csv,rank_by_people,#indicator+rank+people,Rank by average people in Alert or worse (1 = most),rank
+county_exposure_summary.csv,rank_by_frequency,#indicator+rank+frequency,Rank by share of months in Alert or worse (ties share a rank),rank
+asal_exposure_monthly.csv,month,#date+month,First day of the month,date
+asal_exposure_monthly.csv,counties_alert,#indicator+counties+alert,Counties with warning probability >= 0.5 (of 23),counties
+asal_exposure_monthly.csv,people_exposed,#affected+inneed,People in those counties (2019 census population),people
+asal_exposure_monthly.csv,women_15_49_exposed,#affected+f+age_15_49,Women 15-49 in those counties,people
+asal_exposure_monthly.csv,children_u5_exposed,#affected+children+age_0_4,Children under 5 in those counties,people
+asal_exposure_monthly.csv,share_of_asal_population,#indicator+share+exposed,People exposed as a share of the 23-county population,fraction
+asal_exposure_monthly.csv,ndma_counties_alert,#indicator+counties+alert+ndma,"Counties NDMA classified Alert, Alarm or Emergency (months with a full 23-county bulletin only)",counties
+asal_exposure_monthly.csv,ndma_people_exposed,#affected+inneed+ndma,People in those counties (census),people
+asal_exposure_monthly.csv,ndma_counties_labelled,#meta+counties_labelled,Counties with an NDMA phase that month,counties
+ndma_phase_labels.csv,county,#adm1+name,County name (COD-AB spelling),text
+ndma_phase_labels.csv,month,#date+month,"Month classified by the bulletin (from the map caption, checked against the title)",date
+ndma_phase_labels.csv,phase,#status+drought_phase,"NDMA drought phase: Normal, Alert, Alarm, Emergency, Recovery (Pre-Alert where used)",text
+ndma_phase_labels.csv,month_source,#meta+month_source,Where the month was read from,text
+ndma_phase_labels.csv,method,#meta+method,table = county table; narrative = text paragraph,text
+ndma_phase_labels.csv,source_file,#meta+source_file,NDMA National Drought Early Warning Bulletin file the label was read from,text
+validation_summary.csv,index,#indicator+name,Index tested,text
+validation_summary.csv,description,#meta+description,What the index is,text
+validation_summary.csv,n,#meta+n,County-months compared (Recovery months excluded),county-months
+validation_summary.csv,spearman,#indicator+spearman,Spearman correlation with the NDMA phase order (higher = closer agreement),rho
+validation_summary.csv,spearman_lo,#indicator+spearman+lo,"95% CI lower (bootstrap by month, 2,000 resamples)",rho
+validation_summary.csv,spearman_hi,#indicator+spearman+hi,95% CI upper,rho
+validation_summary.csv,auc_alert_or_worse,#indicator+auc,Area under the ROC curve for detecting NDMA Alert or worse,AUC
+validation_summary.csv,auc_lo,#indicator+auc+lo,95% CI lower,AUC
+validation_summary.csv,auc_hi,#indicator+auc+hi,95% CI upper,AUC
+warning_model_summary.csv,predictors,#meta+predictors,"Predictor set: rain (SPI), veg (NDVI z3, VCI), both, or DSI alone",text
+warning_model_summary.csv,lead_months,#meta+lead_months,0 = same month; 1 = predictors from the month before,months
+warning_model_summary.csv,n,#meta+n,County-months,county-months
+warning_model_summary.csv,ndma_alert_or_worse,#meta+n_positive,County-months NDMA classified Alert or worse,county-months
+warning_model_summary.csv,cv_auc,#indicator+auc,Leave-one-year-out cross-validated AUC,AUC
+warning_model_summary.csv,auc_lo,#indicator+auc+lo,95% CI lower (bootstrap by month),AUC
+warning_model_summary.csv,auc_hi,#indicator+auc+hi,95% CI upper,AUC
+warning_model_summary.csv,hit_rate_p50,#indicator+hit_rate,Share of NDMA Alert-or-worse county-months flagged at probability >= 0.5,fraction
+warning_model_summary.csv,false_alarm_ratio_p50,#indicator+false_alarm_ratio,Share of flags that were NDMA Normal or Pre-Alert,fraction
+warning_model_summary.csv,specificity_p50,#indicator+specificity,Share of NDMA Normal/Pre-Alert county-months not flagged,fraction

@@ -1,0 +1,7 @@
+# large or regenerable data
+data/raw/*.zip
+data/raw/*.pdf
+_to_delete/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

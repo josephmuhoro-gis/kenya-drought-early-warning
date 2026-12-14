@@ -1,0 +1,5 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+# system tool: pdftotext (Poppler) for scripts/python/P3_05_parse_ndma_bulletins.py

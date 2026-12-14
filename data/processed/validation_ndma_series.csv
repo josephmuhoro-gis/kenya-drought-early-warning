@@ -1,0 +1,3 @@
+metric,value,lo,hi,n_months
+monthly_mean_series_spearman,0.844,0.683,0.923,35
+within_month_spatial_spearman_median,0.316,0.114,0.473,22

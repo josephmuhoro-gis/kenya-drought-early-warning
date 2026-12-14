@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenya ASAL drought early warning and exposure</title>
+<meta name="description" content="Monthly drought severity, calibrated early warning and population exposure for the 23 NDMA-monitored arid and semi-arid counties of Kenya, 2001-2026.">
+<style>
+:root{
+  color-scheme:light;
+  --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+  --ring:rgba(11,11,11,.10); --mid:#efefef; --nodata:#e7e7e7; --series:#257de0; --accent:#1757ac;
+  --warn:#c24e12;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747;
+  --ring:rgba(255,255,255,.10); --mid:#383838; --nodata:#2a2a2a; --series:#338ced; --accent:#6aabf1;
+  --warn:#f47230;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747;
+    --ring:rgba(255,255,255,.10); --mid:#383838; --nodata:#2a2a2a; --series:#338ced; --accent:#6aabf1;
+    --warn:#f47230;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{max-width:1240px;margin:0 auto;padding:24px 20px 8px;display:flex;gap:16px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+h1{font-size:22px;margin:0 0 4px;font-weight:650}
+.sub{color:var(--ink2);margin:0;max-width:760px}
+main{max-width:1240px;margin:0 auto;padding:0 20px 40px}
+.filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:12px 14px;margin:12px 0}
+.filters label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--ink2)}
+select,button,input[type=range]{font:inherit;color:var(--ink)}
+select,button{background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:6px 9px;cursor:pointer}
+button:hover,select:hover{background:var(--mid)}
+button:focus-visible,select:focus-visible,input:focus-visible,.cty:focus-visible{outline:2px solid var(--series);outline-offset:2px}
+.timectl{flex:1 1 360px;min-width:260px}
+.timectl .row{display:flex;gap:10px;align-items:center}
+.timectl input{flex:1}
+.mlabel{font-size:18px;font-weight:650;color:var(--ink);min-width:92px}
+.badge{display:inline-block;font-size:12px;border:1px solid var(--axis);border-radius:20px;padding:2px 9px;color:var(--ink2);margin-left:6px}
+.badge.hind{border-color:var(--warn);color:var(--warn)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:0 0 12px}
+.stat{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:12px 14px}
+.stat .v{font-size:28px;font-weight:650;line-height:1.15}
+.stat .l{color:var(--ink2);font-size:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:12px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:14px;min-width:0}
+.card h2{font-size:15px;margin:0 0 2px;font-weight:650}
+.card .cap{color:var(--ink2);font-size:12px;margin:0 0 8px}
+svg{display:block;width:100%;height:auto}
+.cty{stroke:var(--surface);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+.cty.sel{stroke:var(--ink);stroke-width:2.2}
+.cty.bg{cursor:default}
+text{fill:var(--ink2);font:11px system-ui,sans-serif}
+.axis line,.axis path{stroke:var(--axis)}
+.gridl{stroke:var(--grid)}
+.legendbar{height:10px;border-radius:3px;margin:6px 0 2px}
+.legrow{display:flex;justify-content:space-between;font-size:11px;color:var(--ink2)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;font-size:12px;color:var(--ink2)}
+.chips span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:11px;height:11px;border-radius:2px;display:inline-block}
+#tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.18);display:none;z-index:9;max-width:260px}
+#tip b{font-size:14px}
+#tip .s{color:var(--ink2)}
+.kv{display:grid;grid-template-columns:auto auto;gap:2px 14px;font-size:13px;margin:6px 0 10px}
+.kv span:nth-child(odd){color:var(--ink2)}
+.phase{display:inline-flex;align-items:center;gap:5px;font-weight:600}
+.row2{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+details{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:10px 14px;margin-top:12px}
+summary{cursor:pointer;font-weight:650}
+table{border-collapse:collapse;width:100%;font-size:12px;margin-top:8px}
+th,td{padding:4px 8px;border-bottom:1px solid var(--grid);text-align:right}
+th:first-child,td:first-child{text-align:left}
+.tw{overflow-x:auto}
+ul.lim{margin:8px 0 0;padding-left:18px}
+ul.lim li{margin:4px 0}
+footer{color:var(--ink2);font-size:12px;margin-top:16px}
+a{color:var(--accent)}
+.dim{opacity:.55;transition:opacity .15s}
+@media (forced-colors:active){.cty{stroke:CanvasText}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Kenya ASAL drought early warning and exposure</h1>
+    <p class="sub">Monthly drought severity, a calibrated early-warning score and the population exposed, for the 23 arid and semi-arid counties monitored by NDMA. March 2001 to August 2026. Rainfall from CHIRPS, vegetation from MODIS, checked against NDMA's own drought phases.</p>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><a href="https://gisworld-483801.projects.earthengine.app/view/kenya-drought-early-warning" target="_blank" rel="noopener">Open the Earth Engine App</a><button id="theme" type="button" aria-label="Switch between light and dark theme">Dark / light</button></div>
+</header>
+<main>
+  <section class="filters" aria-label="Controls">
+    <label>Map shows
+      <select id="ind"></select>
+    </label>
+    <label>Population group
+      <select id="grp">
+        <option value="people">All people</option>
+        <option value="women">Women aged 15-49</option>
+        <option value="u5">Children under 5</option>
+      </select>
+    </label>
+    <div class="timectl">
+      <label for="slider">Month <span id="badge"></span></label>
+      <div class="row">
+        <button id="play" type="button" aria-label="Play or pause the animation">&#9654; Play</button>
+        <input id="slider" type="range" min="0" max="0" step="1" value="0">
+        <span class="mlabel" id="mlabel"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-live="polite">
+    <div class="stat"><div class="v" id="s1"></div><div class="l" id="s1l"></div></div>
+    <div class="stat"><div class="v" id="s2"></div><div class="l" id="s2l"></div></div>
+    <div class="stat"><div class="v" id="s3"></div><div class="l" id="s3l"></div></div>
+  </section>
+
+  <div class="grid">
+    <section class="card">
+      <h2 id="maptitle"></h2>
+      <p class="cap" id="mapcap"></p>
+      <svg id="map" role="img" aria-label="Map of Kenya counties coloured by the selected indicator"></svg>
+      <div id="legend"></div>
+    </section>
+    <section class="card">
+      <h2 id="dname">Select a county</h2>
+      <p class="cap" id="dcap">Click a county on the map or a bar below.</p>
+      <div id="dkv" class="kv"></div>
+      <svg id="detail" role="img" aria-label="Time series for the selected county"></svg>
+      <div class="chips" id="dchips"></div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:12px">
+    <h2 id="exptitle"></h2>
+    <p class="cap">Share of the 23-county population living in counties with warning probability of 0.5 or more (line), and the same from NDMA's bulletins where all 23 counties were classified (dots). Click to jump to a month.</p>
+    <svg id="expo" role="img" aria-label="ASAL-wide population exposed by month"></svg>
+  </section>
+
+  <section class="card" style="margin-top:12px">
+    <div class="row2">
+      <div style="flex:1 1 280px"><h2>Which counties are hit hardest</h2>
+        <p class="cap">Counties ranked over the full record. Click a bar to select the county.</p></div>
+      <label style="font-size:12px;color:var(--ink2);display:flex;flex-direction:column;gap:3px">Rank by
+        <select id="rankby">
+          <option value="avg">Average people in Alert or worse</option>
+          <option value="all">Share of months in Alert or worse, 2001-2026</option>
+          <option value="recent">Share of months in Alert or worse, 2021-2026</option>
+        </select></label>
+    </div>
+    <svg id="rank" role="img" aria-label="County ranking"></svg>
+  </section>
+
+  <details>
+    <summary>How well does it work? Validation against NDMA</summary>
+    <p class="cap" style="margin-top:8px">785 county-months from NDMA bulletins (Feb 2021 onward) compared with the satellite indices. 95% intervals are bootstrapped by month. Leave-one-year-out cross-validation for the warning score.</p>
+    <div class="tw"><table id="valtab"></table></div>
+    <div class="tw"><table id="modtab"></table></div>
+  </details>
+
+  <details>
+    <summary>Limitations</summary>
+    <ul class="lim">
+      <li>NDMA's phases use rainfall and vegetation too, so this shows agreement with the operational classification, not independent ground truth.</li>
+      <li>The warning is better at timing (ASAL-wide monthly series Spearman 0.84) than at ranking counties within one month (median 0.32).</li>
+      <li>The warning score was fitted on 2021-2026 NDMA labels. Warning values before February 2021 are a hindcast and have not been validated.</li>
+      <li>Population is the 2019 census, held fixed for all months. County averages hide pockets of drought within large counties.</li>
+      <li>Full details: <a href="../DATA_QUALITY.md">DATA_QUALITY.md</a>. Data: <a href="../data/package/">data/package</a> (HXL-tagged CSVs with a data dictionary).</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>Table view of the selected month</summary>
+    <div class="tw"><table id="tbl"></table></div>
+  </details>
+
+  <footer>Sources: CHIRPS (UCSB Climate Hazards Center), MODIS MOD13Q1 (NASA), OCHA COD-AB boundaries, KNBS 2019 census, WorldPop 2020 age structure, NDMA National Drought Early Warning Bulletins. Built by Joseph Muhoro Mwangi.</footer>
+</main>
+<div id="tip" role="status"></div>
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+var D=window.DATA, NS="http://www.w3.org/2000/svg";
+var M=D.months.length, FIRST=D.months.indexOf(D.firstValidated);
+var C=D.counties, A=C.filter(function(c){return c.asal});
+var state={ind:"warn",grp:"people",m:M-1,sel:null,rankby:"avg",timer:null};
+
+/* ---------- helpers ---------- */
+function $(id){return document.getElementById(id)}
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function h(n,t,cls){var e=document.createElement(n);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e}
+function clear(e){while(e.firstChild)e.removeChild(e.firstChild)}
+function fmtN(x){return x==null?"n/a":Math.round(x).toLocaleString("en-GB")}
+function fmtM(x){return x===0?"0":(x/1e6).toFixed(1)+" M"}
+function pct(x){return Math.round(x*100)+"%"}
+var MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function mlab(i){var s=D.months[i];return MN[+s.slice(5)-1]+" "+s.slice(0,4)}
+function hex(s){return [1,3,5].map(function(i){return parseInt(s.substr(i,2),16)})}
+function lerp(a,b,t){return a.map(function(v,i){return v+(b[i]-v)*t})}
+function rgb(a){return "rgb("+a.map(Math.round).join(",")+")"}
+function ramp(stops,t){t=Math.max(0,Math.min(1,t));var n=stops.length-1,i=Math.min(n-1,Math.floor(t*n));return rgb(lerp(hex(stops[i]),hex(stops[i+1]),t*n-i))}
+function dark(){var r=document.documentElement.getAttribute("data-theme");return r?r==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches}
+
+/* ---------- colour scales ---------- */
+var ORANGE=["#fdeadc","#f9b98a","#f47230","#c24e12","#7e3108"];
+var BLUE=["#cce3fd","#84b9f3","#338ced","#1b64be","#0e3d7e"];
+var DRY=["#9e1f26","#ec4647"], WET=["#257de0","#0e3d7e"];
+function div(v,lim){ /* negative = dry (red), positive = wet (blue), gray midpoint */
+  var mid=hex(dark()?"#383838":"#efefef"), t=Math.max(-1,Math.min(1,v/lim));
+  if(t<0){var s=-t;return s<.5?rgb(lerp(mid,hex(DRY[1]),s*2)):rgb(lerp(hex(DRY[1]),hex(DRY[0]),(s-.5)*2))}
+  return t<.5?rgb(lerp(mid,hex(WET[0]),t*2)):rgb(lerp(hex(WET[0]),hex(WET[1]),(t-.5)*2));
+}
+var PHC={Normal:"#0aac23","Pre-Alert":"#fbb315",Alert:"#f18a59",Alarm:"#dc3c3d",Emergency:"#7a1214",Recovery:"#6aabf1"};
+var PHN=["Normal","Pre-Alert","Alert","Alarm","Emergency","Recovery"];
+var IND={
+  warn:{label:"Early-warning probability",unit:"probability that NDMA would classify the county Alert or worse",key:"warn",kind:"seq",dom:[0,1],fmt:function(v){return pct(v)},
+        note:"Calibrated probability of Alert or worse. Counties at 50% or more are flagged."},
+  dsi:{label:"Drought Severity Index (DSI)",unit:"standard deviations; negative = drier and browner than normal",key:"dsi",kind:"div",lim:2.5,fmt:function(v){return v.toFixed(2)},note:"Mean of 3-month rainfall (SPI-3) and 3-month vegetation anomaly."},
+  spi3:{label:"3-month rainfall (SPI-3)",unit:"standard deviations from the 1991-2020 normal",key:"spi3",kind:"div",lim:2.5,fmt:function(v){return v.toFixed(2)},note:"Negative = drier than normal over the last 3 months."},
+  ndvi_z3:{label:"Vegetation anomaly (3-month NDVI)",unit:"standard deviations from the 2001-2020 normal",key:"ndvi_z3",kind:"div",lim:2.5,fmt:function(v){return v.toFixed(2)},note:"Negative = less green than normal."},
+  vci:{label:"Vegetation Condition Index (VCI)",unit:"0 = worst on record, 100 = best on record for the month",key:"vci",kind:"div",lim:50,center:50,fmt:function(v){return Math.round(v)},note:"50 = middle of the 2001-2020 range for that month."},
+  rain:{label:"Monthly rainfall",unit:"mm in the month",key:"rain",kind:"seqb",dom:[0,250],fmt:function(v){return Math.round(v)+" mm"},note:"County mean of CHIRPS. Scale capped at 250 mm."},
+  ndma:{label:"NDMA drought phase",unit:"as published in the NDMA bulletin",key:"ndma",kind:"cat",note:"Only months with a bulletin that could be read automatically (Feb 2021 onward)."}
+};
+function val(c,k,m){return c.series?c.series[k][m]:null}
+function colorFor(c,m){
+  var I=IND[state.ind];
+  if(!c.asal)return "var(--nodata)";
+  if(I.kind==="cat"){var p=c.ndma[m];return p?PHC[p]:"var(--nodata)"}
+  var v=val(c,I.key,m);if(v==null)return "var(--nodata)";
+  if(I.kind==="seq")return ramp(ORANGE,(v-I.dom[0])/(I.dom[1]-I.dom[0]));
+  if(I.kind==="seqb")return ramp(BLUE,(v-I.dom[0])/(I.dom[1]-I.dom[0]));
+  return div(v-(I.center||0),I.lim);
+}
+
+/* ---------- tooltip ---------- */
+var tip=$("tip");
+function showTip(ev,nodes){
+  clear(tip);nodes.forEach(function(n){tip.appendChild(n)});tip.style.display="block";
+  var x=ev.clientX+14,y=ev.clientY+14,w=tip.offsetWidth,hh=tip.offsetHeight;
+  if(x+w>window.innerWidth-6)x=ev.clientX-w-14;if(y+hh>window.innerHeight-6)y=ev.clientY-hh-14;
+  tip.style.left=x+"px";tip.style.top=y+"px";
+}
+function hideTip(){tip.style.display="none"}
+function line(a,b){var d=h("div",null);var s=h("span",a,"s");d.appendChild(s);d.appendChild(document.createTextNode(" "+b));return d}
+
+/* ---------- map ---------- */
+var lonMin=180,lonMax=-180,latMin=90,latMax=-90;
+C.forEach(function(c){c.rings.forEach(function(r){r.forEach(function(p){lonMin=Math.min(lonMin,p[0]);lonMax=Math.max(lonMax,p[0]);latMin=Math.min(latMin,p[1]);latMax=Math.max(latMax,p[1])})})});
+var MW=520,MH=Math.round(MW*(latMax-latMin)/(lonMax-lonMin));
+var map=$("map");map.setAttribute("viewBox","0 0 "+MW+" "+MH);
+function px(p){return ((p[0]-lonMin)/(lonMax-lonMin)*MW).toFixed(1)+","+((latMax-p[1])/(latMax-latMin)*MH).toFixed(1)}
+var paths={};
+C.slice().sort(function(a,b){return a.asal-b.asal}).forEach(function(c){
+  var d=c.rings.map(function(r){return "M"+r.map(px).join("L")+"Z"}).join("");
+  var p=el("path",{d:d,class:"cty"+(c.asal?"":" bg")},map);
+  if(c.asal){p.setAttribute("tabindex","0");p.setAttribute("role","button");
+    p.addEventListener("click",function(){select(c.pcode)});
+    p.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();select(c.pcode)}});
+    p.addEventListener("pointermove",function(e){showTip(e,tipCounty(c))});
+    p.addEventListener("pointerleave",hideTip);
+    p.addEventListener("focus",function(){var r=p.getBoundingClientRect();showTip({clientX:r.left+r.width/2,clientY:r.top+r.height/2},tipCounty(c))});
+    p.addEventListener("blur",hideTip);
+  }else{
+    p.addEventListener("pointermove",function(e){showTip(e,[h("b",c.name),line("","Not an ASAL county monitored by NDMA")])});
+    p.addEventListener("pointerleave",hideTip);
+  }
+  paths[c.pcode]=p;
+});
+function tipCounty(c){
+  var m=state.m,out=[h("b",c.name)];
+  var I=IND[state.ind];
+  if(I.kind==="cat"){out.push(line("NDMA phase",c.ndma[m]||"no bulletin this month"))}
+  else{var v=val(c,I.key,m);out.push(line(I.label,v==null?"n/a":I.fmt(v)))}
+  var w=val(c,"warn",m);if(state.ind!=="warn"&&w!=null)out.push(line("Warning probability",pct(w)));
+  out.push(line("Population (2019)",fmtN(c.pop)));
+  return out;
+}
+function paintMap(){
+  C.forEach(function(c){paths[c.pcode].setAttribute("fill",colorFor(c,state.m))});
+  C.forEach(function(c){if(c.asal){var I=IND[state.ind],v=I.kind==="cat"?(c.ndma[state.m]||"no bulletin"):(val(c,I.key,state.m)==null?"n/a":I.fmt(val(c,I.key,state.m)));
+    paths[c.pcode].setAttribute("aria-label",c.name+", "+I.label+": "+v)}});
+  if(state.sel&&paths[state.sel]){paths[state.sel].classList.add("sel");paths[state.sel].parentNode.appendChild(paths[state.sel])}
+  var I=IND[state.ind];$("maptitle").textContent=I.label+", "+mlab(state.m);
+  $("mapcap").textContent=I.note;
+  legend();
+}
+function legend(){
+  var I=IND[state.ind],L=$("legend");clear(L);
+  if(I.kind==="cat"){var d=h("div",null,"chips");PHN.forEach(function(p){var s=h("span");var b=h("i",null,"sw");b.style.background=PHC[p];s.appendChild(b);s.appendChild(document.createTextNode(p));d.appendChild(s)});
+    var s2=h("span");var b2=h("i",null,"sw");b2.style.background="var(--nodata)";s2.appendChild(b2);s2.appendChild(document.createTextNode("no bulletin / not ASAL"));d.appendChild(s2);L.appendChild(d);return}
+  var bar=h("div",null,"legendbar"),stops=[],n=20,i;
+  for(i=0;i<=n;i++){var t=i/n;
+    if(I.kind==="seq")stops.push(ramp(ORANGE,t));else if(I.kind==="seqb")stops.push(ramp(BLUE,t));else stops.push(div((t*2-1)*I.lim,I.lim))}
+  bar.style.background="linear-gradient(90deg,"+stops.join(",")+")";L.appendChild(bar);
+  var r=h("div",null,"legrow"),a,b,mid=null;
+  if(I.kind==="seq"){a="0%";b="100%"}
+  else if(I.kind==="seqb"){a="0";b=I.dom[1]+" mm or more"}
+  else if(state.ind==="vci"){a="0 (driest)";mid="50";b="100 (wettest)"}
+  else{a="-"+I.lim+" (dry)";mid="0 (normal)";b="+"+I.lim+" (wet)"}
+  r.appendChild(h("span",a));if(mid)r.appendChild(h("span",mid));r.appendChild(h("span",b));L.appendChild(r);
+  L.appendChild(h("div",I.unit,"cap"));
+}
+
+/* ---------- stats ---------- */
+function exposed(k,m){return D.exposure[k][m]}
+var GN={people:"people",women:"women aged 15-49",u5:"children under 5"};
+function paintStats(){
+  var m=state.m,g=state.grp,ex=D.exposure;
+  var nA=ex.counties[m];
+  $("s1").textContent=nA+" of 23";$("s1l").textContent="counties flagged Alert or worse (warning probability 50% or more) in "+mlab(m);
+  var tot=g==="people"?D.total_pop:A.reduce(function(s,c){return s+c[g]},0);
+  $("s2").textContent=fmtM(ex[g][m]);$("s2l").textContent=GN[g]+" in flagged counties, "+pct(ex[g][m]/tot)+" of the ASAL total";
+  if(ex.ndma_counties[m]!=null){$("s3").textContent=ex.ndma_counties[m]+" of 23";$("s3l").textContent="counties NDMA classified Alert, Alarm or Emergency in its bulletin (" +fmtM(ex.ndma_people[m])+" people)"}
+  else{$("s3").textContent="n/a";$("s3l").textContent="no complete NDMA classification for this month to compare with"}
+  var b=$("badge");clear(b);
+  if(m<FIRST){var s=h("span","Hindcast: warning not validated","badge hind");b.appendChild(s)}else{b.appendChild(h("span","NDMA labels available","badge"))}
+  $("mlabel").textContent=mlab(m);$("slider").value=m;
+  $("slider").setAttribute("aria-valuetext",mlab(m));
+}
+
+/* ---------- generic line chart ---------- */
+function lineChart(svg,o){ /* o:{w,h,ml,mr,mt,mb,xs[],ys[],dom,ticks,fmt,ref[],onclick,sel,tipfn,dots[]} */
+  clear(svg);var W=o.w,H=o.h;svg.setAttribute("viewBox","0 0 "+W+" "+H);
+  var x0=o.ml,x1=W-o.mr,y0=H-o.mb,y1=o.mt,n=o.ys.length;
+  function X(i){return x0+(x1-x0)*i/(n-1)}
+  function Y(v){return y0-(y0-y1)*(v-o.dom[0])/(o.dom[1]-o.dom[0])}
+  o.ticks.forEach(function(t){el("line",{x1:x0,x2:x1,y1:Y(t),y2:Y(t),class:"gridl"},svg);var tx=el("text",{x:x0-6,y:Y(t)+4,"text-anchor":"end"},svg);tx.textContent=o.fmt(t)});
+  for(var yr=2002;yr<=2026;yr+=4){var i=D.months.indexOf(yr+"-03");if(i<0)continue;var t2=el("text",{x:X(i),y:H-o.mb+16,"text-anchor":"middle"},svg);t2.textContent=yr;el("line",{x1:X(i),x2:X(i),y1:y0,y2:y0+4,stroke:"var(--axis)"},svg)}
+  el("line",{x1:x0,x2:x1,y1:y0,y2:y0,stroke:"var(--axis)"},svg);
+  var fi=FIRST;
+  el("rect",{x:x0,y:y1,width:X(fi)-x0,height:y0-y1,fill:"var(--grid)",opacity:.35},svg);
+  var ht=el("text",{x:x0+6,y:y1+12},svg);ht.textContent="hindcast (before NDMA labels)";
+  (o.ref||[]).forEach(function(r){el("line",{x1:x0,x2:x1,y1:Y(r.v),y2:Y(r.v),stroke:"var(--ink2)","stroke-dasharray":"4 3","stroke-width":1},svg);
+    var t=el("text",{x:x1,y:Y(r.v)-4,"text-anchor":"end"},svg);t.textContent=r.l});
+  var d="",pen=false;
+  o.ys.forEach(function(v,i){if(v==null){pen=false;return}d+=(pen?"L":"M")+X(i).toFixed(1)+","+Y(Math.max(o.dom[0],Math.min(o.dom[1],v))).toFixed(1);pen=true});
+  el("path",{d:d,fill:"none",stroke:o.color||"var(--series)","stroke-width":1.6,"stroke-linejoin":"round"},svg);
+  (o.dots||[]).forEach(function(p){el("circle",{cx:X(p.i),cy:Y(p.v),r:3.5,fill:p.fill||"var(--ink)",stroke:"var(--surface)","stroke-width":1.5},svg)});
+  var selLine=el("line",{x1:X(o.sel),x2:X(o.sel),y1:y1,y2:y0,stroke:"var(--ink)","stroke-width":1.5},svg);
+  var cross=el("line",{y1:y1,y2:y0,stroke:"var(--ink2)","stroke-width":1,visibility:"hidden"},svg);
+  var hit=el("rect",{x:x0,y:y1,width:x1-x0,height:y0-y1,fill:"transparent",style:"cursor:pointer"},svg);
+  function idx(ev){var r=svg.getBoundingClientRect(),sx=(ev.clientX-r.left)/r.width*W;return Math.max(0,Math.min(n-1,Math.round((sx-x0)/(x1-x0)*(n-1))))}
+  hit.addEventListener("pointermove",function(ev){var i=idx(ev);cross.setAttribute("x1",X(i));cross.setAttribute("x2",X(i));cross.setAttribute("visibility","visible");showTip(ev,o.tipfn(i))});
+  hit.addEventListener("pointerleave",function(){cross.setAttribute("visibility","hidden");hideTip()});
+  hit.addEventListener("click",function(ev){o.onclick(idx(ev))});
+  return {X:X,Y:Y};
+}
+
+/* ---------- detail ---------- */
+function select(pc){state.sel=pc;C.forEach(function(c){paths[c.pcode].classList.remove("sel")});paintAll()}
+function paintDetail(){
+  var c=state.sel&&C.filter(function(x){return x.pcode===state.sel})[0],kv=$("dkv"),ch=$("dchips");clear(kv);clear(ch);
+  if(!c){$("dname").textContent="Select a county";$("dcap").textContent="Click a county on the map or a bar below.";clear($("detail"));return}
+  var m=state.m,I=IND[state.ind==="ndma"?"warn":state.ind],key=I.key;
+  $("dname").textContent=c.name;$("dcap").textContent=mlab(m)+" · population "+fmtN(c.pop)+" (2019 census)";
+  function add(a,b){kv.appendChild(h("span",a));kv.appendChild(h("span",b))}
+  var w=val(c,"warn",m);add("Warning probability",w==null?"n/a":pct(w));
+  var ds=val(c,"dsi",m);add("Drought Severity Index",ds==null?"n/a":ds.toFixed(2));
+  var ph=c.ndma[m];var sp=h("span",null,"phase");
+  if(ph){var b=h("i",null,"sw");b.style.background=PHC[ph];sp.appendChild(b);sp.appendChild(document.createTextNode(ph))}else sp.textContent="no bulletin";
+  kv.appendChild(h("span","NDMA phase"));kv.appendChild(sp);
+  add("In Alert or worse in the same month",(w!=null&&w>=.5)?fmtN(c[state.grp==="people"?"pop":state.grp])+" "+GN[state.grp]:"none");
+  add("Share of months flagged",Math.round(c.summary.pct_months_alert_2001_2026)+"% (2001-2026), "+Math.round(c.summary.pct_months_alert_2021_2026)+"% (2021-2026)");
+  add("Longest flagged spell",c.summary.longest_spell_months+" months");
+  var dom,ticks,ref=[];
+  if(key==="warn"){dom=[0,1];ticks=[0,.5,1];ref=[{v:.5,l:"flag at 50%"}]}
+  else if(key==="vci"){dom=[0,100];ticks=[0,50,100]}
+  else if(key==="rain"){var mx=Math.max.apply(null,c.series.rain.filter(function(v){return v!=null}));dom=[0,Math.ceil(mx/50)*50];ticks=[0,dom[1]/2,dom[1]]}
+  else{dom=[-3,3];ticks=[-3,-2,-1,0,1,2,3];if(key==="dsi")ref=[{v:-1,l:"Alert threshold -1"}]}
+  var dots=[];Object.keys(c.ndma).forEach(function(k){});
+  var geom=lineChart($("detail"),{w:560,h:330,ml:38,mr:10,mt:10,mb:50,ys:c.series[key],dom:dom,ticks:ticks,fmt:function(t){return key==="warn"?pct(t):String(t)},ref:ref,sel:m,
+    onclick:function(i){setMonth(i)},
+    tipfn:function(i){var v=c.series[key][i],o=[h("b",mlab(i)),line(IND[state.ind==="ndma"?"warn":state.ind].label,v==null?"n/a":IND[state.ind==="ndma"?"warn":state.ind].fmt(v))];
+      if(c.ndma[i])o.push(line("NDMA phase",c.ndma[i]));return o}});
+  /* NDMA strip under the axis */
+  var svg=$("detail");
+  var y=330-50+22;
+  Object.keys(c.ndma).forEach(function(k){var p=c.ndma[k];var x=geom.X(+k);el("rect",{x:x-2,y:y,width:4,height:10,fill:PHC[p],rx:1},svg)});
+  var lb=el("text",{x:38,y:y+22},svg);lb.textContent="NDMA phase by month";
+  PHN.forEach(function(p){var s=h("span");var b=h("i",null,"sw");b.style.background=PHC[p];s.appendChild(b);s.appendChild(document.createTextNode(p));ch.appendChild(s)});
+  $("detail").setAttribute("aria-label",c.name+": "+IND[state.ind==="ndma"?"warn":state.ind].label+" over time");
+}
+
+/* ---------- exposure series ---------- */
+function paintExpo(){
+  var g=state.grp,ex=D.exposure,tot=g==="people"?D.total_pop:A.reduce(function(s,c){return s+c[g]},0);
+  $("exptitle").textContent="Share of ASAL "+GN[g]+" in counties flagged Alert or worse";
+  var ys=ex[g].map(function(v){return v/tot}),dots=[];
+  ex.ndma_people.forEach(function(v,i){if(v!=null)dots.push({i:i,v:g==="people"?v/D.total_pop:(function(){var s=0;var mm=i;A.forEach(function(c){if(c.ndma[mm]&&["Alert","Alarm","Emergency"].indexOf(c.ndma[mm])>=0)s+=c[g]});return s/tot})(),fill:"var(--ink)"})});
+  lineChart($("expo"),{w:1100,h:230,ml:40,mr:12,mt:10,mb:28,ys:ys,dom:[0,1],ticks:[0,.25,.5,.75,1],fmt:pct,sel:state.m,dots:dots,onclick:setMonth,
+    tipfn:function(i){var o=[h("b",mlab(i)),line("Model",pct(ys[i])+" · "+fmtM(ex[g][i])),line("Counties flagged",ex.counties[i]+" of 23")];
+      if(ex.ndma_people[i]!=null){var nd=0;A.forEach(function(c){if(["Alert","Alarm","Emergency"].indexOf(c.ndma[i])>=0)nd+=g==="people"?c.pop:c[g]});o.push(line("NDMA",pct(nd/tot)+" · "+ex.ndma_counties[i]+" counties"))}
+      return o}});
+}
+
+/* ---------- ranking ---------- */
+function paintRank(){
+  var svg=$("rank");clear(svg);var rb=state.rankby,g=state.grp;
+  var gk={people:"avg_people_in_alert",women:"avg_women_15_49_in_alert",u5:"avg_children_u5_in_alert"}[g];
+  function v(c){return rb==="avg"?c.summary[gk]:rb==="all"?c.summary.pct_months_alert_2001_2026:c.summary.pct_months_alert_2021_2026}
+  var rows=A.slice().sort(function(a,b){return v(b)-v(a)});
+  var rh=19,W=1100,ml=110,mr=70,H=rows.length*rh+22,mx=Math.max.apply(null,rows.map(v));
+  svg.setAttribute("viewBox","0 0 "+W+" "+H);
+  function lab(x){return rb==="avg"?fmtN(x):Math.round(x)+"%"}
+  rows.forEach(function(c,i){
+    var y=i*rh+4,w=(W-ml-mr)*v(c)/mx;
+    var t=el("text",{x:ml-8,y:y+11,"text-anchor":"end"},svg);t.textContent=c.name;
+    var r=el("rect",{x:ml,y:y,width:Math.max(2,w),height:12,rx:2,fill:c.pcode===state.sel?"var(--ink)":"var(--series)",style:"cursor:pointer"},svg);
+    var vt=el("text",{x:ml+Math.max(2,w)+6,y:y+11},svg);vt.textContent=lab(v(c));
+    var hit=el("rect",{x:0,y:y-3,width:W,height:rh,fill:"transparent",style:"cursor:pointer",tabindex:0,role:"button","aria-label":c.name+" "+lab(v(c))},svg);
+    hit.addEventListener("click",function(){select(c.pcode)});
+    hit.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();select(c.pcode)}});
+    hit.addEventListener("pointermove",function(e){showTip(e,[h("b",c.name),line("",lab(v(c))+(rb==="avg"?" "+GN[g]+" on average in Alert or worse":" of months flagged")),line("Population",fmtN(c.pop))])});
+    hit.addEventListener("pointerleave",hideTip);
+  });
+}
+
+/* ---------- tables ---------- */
+function paintTables(){
+  var t=$("tbl");clear(t);var hd=h("tr");["County","Population","Warning","DSI","SPI-3","NDVI z3","VCI","NDMA"].forEach(function(s){hd.appendChild(h("th",s))});t.appendChild(hd);
+  A.slice().sort(function(a,b){return (val(b,"warn",state.m)||0)-(val(a,"warn",state.m)||0)}).forEach(function(c){
+    var r=h("tr");var m=state.m;
+    [c.name,fmtN(c.pop),val(c,"warn",m)==null?"n/a":pct(val(c,"warn",m)),val(c,"dsi",m)==null?"n/a":val(c,"dsi",m).toFixed(2),val(c,"spi3",m)==null?"n/a":val(c,"spi3",m).toFixed(2),val(c,"ndvi_z3",m)==null?"n/a":val(c,"ndvi_z3",m).toFixed(2),val(c,"vci",m)==null?"n/a":Math.round(val(c,"vci",m)),c.ndma[m]||"-"].forEach(function(s){r.appendChild(h("td",s))});t.appendChild(r)});
+}
+function staticTables(){
+  var t=$("valtab"),hd=h("tr");["Index vs NDMA phase","County-months","Spearman (95% CI)","AUC Alert or worse (95% CI)"].forEach(function(s){hd.appendChild(h("th",s))});t.appendChild(hd);
+  D.validation.forEach(function(v){var r=h("tr");[v.description,v.n,v.spearman+" ("+v.spearman_lo+" to "+v.spearman_hi+")",v.auc_alert_or_worse+" ("+v.auc_lo+" to "+v.auc_hi+")"].forEach(function(s){r.appendChild(h("td",s))});t.appendChild(r)});
+  var t2=$("modtab"),h2=h("tr");["Calibrated warning model","Lead","Cross-validated AUC (95% CI)","Flags real Alert+ (hit rate)","False alarms"].forEach(function(s){h2.appendChild(h("th",s))});t2.appendChild(h2);
+  var NM={rain:"Rainfall only",veg:"Vegetation only",both:"Rainfall + vegetation",dsi:"DSI alone"};
+  D.model.forEach(function(v){var r=h("tr");[NM[v.predictors]||v.predictors,v.lead_months===0?"same month":"1 month ahead",v.cv_auc+" ("+v.auc_lo+" to "+v.auc_hi+")",pct(v.hit_rate_p50),pct(v.false_alarm_ratio_p50)].forEach(function(s){r.appendChild(h("td",s))});t2.appendChild(r)});
+}
+
+/* ---------- controls ---------- */
+function setMonth(i){state.m=i;paintAll()}
+function paintAll(){paintStats();paintMap();paintDetail();paintExpo();paintRank();paintTables()}
+var sel=$("ind");Object.keys(IND).forEach(function(k){var o=h("option",IND[k].label);o.value=k;sel.appendChild(o)});
+sel.addEventListener("change",function(){state.ind=sel.value;paintAll()});
+$("grp").addEventListener("change",function(e){state.grp=e.target.value;paintAll()});
+$("rankby").addEventListener("change",function(e){state.rankby=e.target.value;paintRank()});
+var sl=$("slider");sl.max=M-1;sl.addEventListener("input",function(){state.m=+sl.value;paintAll()});
+$("play").addEventListener("click",function(){
+  if(state.timer){clearInterval(state.timer);state.timer=null;$("play").innerHTML="&#9654; Play";return}
+  if(state.m>=M-1)state.m=0;$("play").innerHTML="&#10074;&#10074; Pause";
+  state.timer=setInterval(function(){if(state.m>=M-1){clearInterval(state.timer);state.timer=null;$("play").innerHTML="&#9654; Play";return}state.m++;paintAll()},140);
+});
+$("theme").addEventListener("click",function(){var r=document.documentElement;r.setAttribute("data-theme",dark()?"light":"dark");paintAll()});
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paintAll);
+staticTables();
+var q=new URLSearchParams(location.search);
+if(q.get("ind")&&IND[q.get("ind")]){state.ind=q.get("ind");sel.value=state.ind}
+if(q.get("m")){var mi=D.months.indexOf(q.get("m"));if(mi>=0)state.m=mi}
+if(q.get("county")){var cc=A.filter(function(c){return c.name.toLowerCase()===q.get("county").toLowerCase()})[0];if(cc)state.sel=cc.pcode}
+if(q.get("theme"))document.documentElement.setAttribute("data-theme",q.get("theme"));
+paintAll();
+})();
+</script>
+</body>
+</html>

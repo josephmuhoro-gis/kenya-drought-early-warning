@@ -1,0 +1,2 @@
+months,pearson,spearman,mean_observed_people,mean_modelled_people,bias_people,mean_abs_error_people,mean_abs_error_share_of_population
+30,0.958,0.934,5977324,5624776,-352548,1226481,0.072
