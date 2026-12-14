@@ -4,7 +4,7 @@ A monthly drought monitoring and early-warning product for the 23 arid and semi-
 
 **Live products**
 - Earth Engine App: https://gisworld-483801.projects.earthengine.app/view/kenya-drought-early-warning
-- Interactive dashboard: `dashboard/index.html` (GitHub Pages link to be added at publication)
+- Interactive dashboard: https://josephmuhoro-gis.github.io/kenya-drought-early-warning/dashboard/
 
 ## Main results
 - Drought Severity Index (rainfall plus vegetation) agrees with NDMA phases on 785 county-months: Spearman 0.65, AUC for Alert or worse 0.90.
