@@ -455,6 +455,7 @@ $("play").addEventListener("click",function(){
 $("theme").addEventListener("click",function(){var r=document.documentElement;r.setAttribute("data-theme",dark()?"light":"dark");paintAll()});
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paintAll);
 staticTables();
+var DEF=D.months.indexOf("2022-09");if(DEF>=0)state.m=DEF;
 var q=new URLSearchParams(location.search);
 if(q.get("ind")&&IND[q.get("ind")]){state.ind=q.get("ind");sel.value=state.ind}
 if(q.get("m")){var mi=D.months.indexOf(q.get("m"));if(mi>=0)state.m=mi}
